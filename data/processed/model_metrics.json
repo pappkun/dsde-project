@@ -1,0 +1,23 @@
+{
+  "split_date": "2026-08-30",
+  "train_rows": 5094,
+  "test_rows": 3082,
+  "best_model": "Random Forest Regressor",
+  "models": {
+    "Ridge Regression (Linear Baseline)": {
+      "mae": 15.381,
+      "rmse": 21.047,
+      "r2": 0.0147
+    },
+    "Random Forest Regressor": {
+      "mae": 12.139,
+      "rmse": 15.338,
+      "r2": 0.4767
+    },
+    "HistGradientBoosting Regressor": {
+      "mae": 12.411,
+      "rmse": 15.676,
+      "r2": 0.4534
+    }
+  }
+}

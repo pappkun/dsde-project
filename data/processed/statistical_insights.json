@@ -1,0 +1,76 @@
+{
+  "overall": {
+    "mean_traffic_index": 34.62,
+    "peak_hour": 19,
+    "peak_hour_traffic": 73.22,
+    "quietest_hour": 6,
+    "quietest_hour_traffic": 21.4
+  },
+  "rain_impact": {
+    "dry_mean": 32.5,
+    "rain_mean": 36.85,
+    "diff_points": 4.35,
+    "rush_dry_mean": 39.61,
+    "rush_rain_mean": 44.31,
+    "welch_t_stat": 11.493,
+    "welch_p_value": 0.0,
+    "mannwhitney_p_value": 0.0,
+    "glare_dry_mean": 0.01123,
+    "glare_rain_mean": 0.01215,
+    "rainy_observations": 5157
+  },
+  "weekday_vs_weekend": {
+    "weekday_mean": 35.71,
+    "weekend_mean": 31.97,
+    "diff_points": 3.74,
+    "welch_p_value": 0.0
+  },
+  "air_quality_correlations": {
+    "pm2_5": {
+      "pearson_r": 0.4246,
+      "p_value": 3e-06,
+      "lag1h_r": 0.3573
+    },
+    "nitrogen_dioxide": {
+      "pearson_r": 0.5012,
+      "p_value": 0.0,
+      "lag1h_r": 0.5047
+    },
+    "carbon_monoxide": {
+      "pearson_r": 0.5365,
+      "p_value": 0.0,
+      "lag1h_r": 0.5614
+    },
+    "us_aqi": {
+      "pearson_r": 0.1341,
+      "p_value": 0.160592,
+      "lag1h_r": 0.1201
+    }
+  },
+  "spatial_poi_correlations": {
+    "dist_to_cbd_km": {
+      "pearson_r": -0.0723,
+      "p_value": 0.47498
+    },
+    "dist_nearest_transit_km": {
+      "pearson_r": -0.0863,
+      "p_value": 0.39352
+    },
+    "transit_count_1km": {
+      "pearson_r": 0.0514,
+      "p_value": 0.61125
+    },
+    "education_count_1km": {
+      "pearson_r": -0.0865,
+      "p_value": 0.39236
+    },
+    "mall_count_1km": {
+      "pearson_r": 0.0046,
+      "p_value": 0.96359
+    },
+    "total_poi_1km": {
+      "pearson_r": 0.0101,
+      "p_value": 0.92043
+    }
+  }
+}

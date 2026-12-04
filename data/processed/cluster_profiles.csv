@@ -1,0 +1,129 @@
+cluster_id,is_weekend,hour,traffic_index,cluster_name
+0,0,6,30.52583142857143,Morning Commuter Corridor
+0,0,7,35.428591346153844,Morning Commuter Corridor
+0,0,8,40.04155968992248,Morning Commuter Corridor
+0,0,9,36.79216124031008,Morning Commuter Corridor
+0,0,10,39.70321550387597,Morning Commuter Corridor
+0,0,11,34.6463992248062,Morning Commuter Corridor
+0,0,12,27.55462558139535,Morning Commuter Corridor
+0,0,13,29.01238449612403,Morning Commuter Corridor
+0,0,14,30.37225581395349,Morning Commuter Corridor
+0,0,15,35.68043488372093,Morning Commuter Corridor
+0,0,16,49.94128139534884,Morning Commuter Corridor
+0,0,17,47.44735625,Morning Commuter Corridor
+0,0,18,49.6426671875,Morning Commuter Corridor
+0,0,19,70.62772734375,Morning Commuter Corridor
+0,0,20,34.358393700787396,Morning Commuter Corridor
+0,0,21,30.879154929577467,Morning Commuter Corridor
+0,1,6,20.458219230769227,Morning Commuter Corridor
+0,1,7,18.739146153846153,Morning Commuter Corridor
+0,1,8,21.62733846153846,Morning Commuter Corridor
+0,1,9,17.921211538461538,Morning Commuter Corridor
+0,1,10,23.941088461538463,Morning Commuter Corridor
+0,1,11,21.468500000000002,Morning Commuter Corridor
+0,1,12,21.646801923076925,Morning Commuter Corridor
+0,1,13,35.819894230769236,Morning Commuter Corridor
+0,1,14,45.45413461538461,Morning Commuter Corridor
+0,1,15,63.21483076923077,Morning Commuter Corridor
+0,1,16,50.610694230769234,Morning Commuter Corridor
+0,1,17,47.2196,Morning Commuter Corridor
+0,1,18,58.594042307692305,Morning Commuter Corridor
+0,1,19,72.33407115384615,Morning Commuter Corridor
+0,1,20,27.195840384615387,Morning Commuter Corridor
+0,1,21,21.290833333333335,Morning Commuter Corridor
+1,0,6,19.156252258064516,Evening & Commercial Arterial
+1,0,7,25.788961935483872,Evening & Commercial Arterial
+1,0,8,28.075794329896908,Evening & Commercial Arterial
+1,0,9,27.884336597938145,Evening & Commercial Arterial
+1,0,10,31.400694329896908,Evening & Commercial Arterial
+1,0,11,24.89820463917526,Evening & Commercial Arterial
+1,0,12,21.132842268041234,Evening & Commercial Arterial
+1,0,13,24.07443092783505,Evening & Commercial Arterial
+1,0,14,23.364774611398964,Evening & Commercial Arterial
+1,0,15,25.995385051546393,Evening & Commercial Arterial
+1,0,16,42.914600515463924,Evening & Commercial Arterial
+1,0,17,41.409908762886595,Evening & Commercial Arterial
+1,0,18,51.839470618556696,Evening & Commercial Arterial
+1,0,19,74.12479690721649,Evening & Commercial Arterial
+1,0,20,38.40881958762886,Evening & Commercial Arterial
+1,0,21,35.650198019801984,Evening & Commercial Arterial
+1,1,6,11.884453246753246,Evening & Commercial Arterial
+1,1,7,13.743787012987013,Evening & Commercial Arterial
+1,1,8,12.771076623376622,Evening & Commercial Arterial
+1,1,9,11.598265384615384,Evening & Commercial Arterial
+1,1,10,15.258417948717948,Evening & Commercial Arterial
+1,1,11,13.575494736842105,Evening & Commercial Arterial
+1,1,12,16.79514285714286,Evening & Commercial Arterial
+1,1,13,23.28373896103896,Evening & Commercial Arterial
+1,1,14,31.969114285714284,Evening & Commercial Arterial
+1,1,15,48.580644155844155,Evening & Commercial Arterial
+1,1,16,43.95622467532468,Evening & Commercial Arterial
+1,1,17,44.24578051948052,Evening & Commercial Arterial
+1,1,18,58.56483506493506,Evening & Commercial Arterial
+1,1,19,75.6775051948052,Evening & Commercial Arterial
+1,1,20,33.02380779220779,Evening & Commercial Arterial
+1,1,21,34.38925,Evening & Commercial Arterial
+2,0,6,21.324383838383838,Balanced Urban Connector
+2,0,7,23.86047142857143,Balanced Urban Connector
+2,0,8,25.050934426229507,Balanced Urban Connector
+2,0,9,24.838238211382112,Balanced Urban Connector
+2,0,10,29.37948617886179,Balanced Urban Connector
+2,0,11,24.70521788617886,Balanced Urban Connector
+2,0,12,19.81621382113821,Balanced Urban Connector
+2,0,13,22.03818617886179,Balanced Urban Connector
+2,0,14,21.689363934426233,Balanced Urban Connector
+2,0,15,24.82430243902439,Balanced Urban Connector
+2,0,16,37.49355887096774,Balanced Urban Connector
+2,0,17,31.26047822580645,Balanced Urban Connector
+2,0,18,44.59935403225807,Balanced Urban Connector
+2,0,19,75.74920725806452,Balanced Urban Connector
+2,0,20,26.3703,Balanced Urban Connector
+2,0,21,22.924705882352942,Balanced Urban Connector
+2,1,6,17.099692,Balanced Urban Connector
+2,1,7,13.141748,Balanced Urban Connector
+2,1,8,14.23741,Balanced Urban Connector
+2,1,9,11.212732,Balanced Urban Connector
+2,1,10,14.605872,Balanced Urban Connector
+2,1,11,14.05048,Balanced Urban Connector
+2,1,12,16.237814,Balanced Urban Connector
+2,1,13,23.705952000000003,Balanced Urban Connector
+2,1,14,32.376528,Balanced Urban Connector
+2,1,15,39.780072,Balanced Urban Connector
+2,1,16,31.939902000000004,Balanced Urban Connector
+2,1,17,29.47511,Balanced Urban Connector
+2,1,18,48.657388,Balanced Urban Connector
+2,1,19,75.873218,Balanced Urban Connector
+2,1,20,18.566428000000002,Balanced Urban Connector
+2,1,21,16.982,Balanced Urban Connector
+3,0,6,31.779302439024388,High-Density CBD Core
+3,0,7,42.345707499999996,High-Density CBD Core
+3,0,8,44.572317999999996,High-Density CBD Core
+3,0,9,45.829234,High-Density CBD Core
+3,0,10,49.76269,High-Density CBD Core
+3,0,11,43.828765999999995,High-Density CBD Core
+3,0,12,38.2635,High-Density CBD Core
+3,0,13,40.690366,High-Density CBD Core
+3,0,14,42.389300000000006,High-Density CBD Core
+3,0,15,42.67563,High-Density CBD Core
+3,0,16,60.649318,High-Density CBD Core
+3,0,17,60.30343,High-Density CBD Core
+3,0,18,58.131316,High-Density CBD Core
+3,0,19,65.989248,High-Density CBD Core
+3,0,20,44.53003,High-Density CBD Core
+3,0,21,41.952222222222225,High-Density CBD Core
+3,1,6,19.829410000000003,High-Density CBD Core
+3,1,7,21.41827,High-Density CBD Core
+3,1,8,27.31754,High-Density CBD Core
+3,1,9,28.249705,High-Density CBD Core
+3,1,10,33.826205,High-Density CBD Core
+3,1,11,33.500805,High-Density CBD Core
+3,1,12,34.88384,High-Density CBD Core
+3,1,13,38.80727,High-Density CBD Core
+3,1,14,49.393325,High-Density CBD Core
+3,1,15,62.75333500000001,High-Density CBD Core
+3,1,16,52.829835,High-Density CBD Core
+3,1,17,52.27358,High-Density CBD Core
+3,1,18,62.22408,High-Density CBD Core
+3,1,19,69.501645,High-Density CBD Core
+3,1,20,36.14293,High-Density CBD Core
+3,1,21,35.362500000000004,High-Density CBD Core

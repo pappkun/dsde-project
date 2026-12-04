@@ -1,0 +1,52 @@
+camera_id,location_clean,urban_zone,latitude,longitude,timestamp_hour,day_name,hour,traffic_index,expected_traffic,anomaly_z,rain,rain_category,pm2_5
+604,Silom-Naradhiwas Intersection,Inner CBD (Siam–Silom–Asok),13.72629,100.52776,2026-08-31 20:00:00,Monday,20,75.64,39.05,2.25,0.6,Light Rain,15.9
+233,Opposite Chitralada Palace on Rama 5 Road,Old Town & Civic Center (Phra Nakhon–Dusit),13.76967,100.51695,2026-08-25 09:00:00,Tuesday,9,70.2,20.86,2.24,0.0,Dry,9.6
+206,Footbridge near Soi Narathiwas 20 on Narathiwas Road,South / Rama III–Yan Nawa,13.70545,100.53835,2026-08-25 09:00:00,Tuesday,9,74.11,24.99,2.22,0.0,Dry,9.6
+32,Bang Yi Rue Intersection  on Phetkasem Road,Thonburi (West Bank),13.72726,100.48711,2026-08-25 09:00:00,Tuesday,9,81.14,35.37,2.21,0.0,Dry,9.6
+604,Silom-Naradhiwas Intersection,Inner CBD (Siam–Silom–Asok),13.72629,100.52776,2026-08-31 19:00:00,Monday,19,92.63,78.49,2.21,0.5,Light Rain,24.4
+36,Near the police box and BRT Ratchapruek Station on Ratchapruek Road,Thonburi (West Bank),13.71497,100.47785,2026-08-25 09:00:00,Tuesday,9,88.04,28.57,2.19,0.0,Dry,9.6
+75,Under the overpass on Narathiwas Road,South / Rama III–Yan Nawa,13.70057,100.5413,2026-08-31 20:00:00,Monday,20,70.31,40.73,2.19,0.6,Light Rain,15.9
+230,Entrance to Soi Ranong 2 on Rama 5 Road,Old Town & Civic Center (Phra Nakhon–Dusit),13.78793,100.52695,2026-08-25 09:00:00,Tuesday,9,77.62,24.95,2.18,0.0,Dry,9.6
+619,Pathum Wan  Intersection,Inner CBD (Siam–Silom–Asok),13.73104,100.53356,2026-08-25 09:00:00,Tuesday,9,82.22,23.05,2.18,0.0,Dry,9.6
+176,Footbridge in front of Chatuchak Park on Phahon Yothin Road,North Corridor (Chatuchak–Lat Phrao),13.80161,100.55333,2026-08-25 09:00:00,Tuesday,9,81.43,25.79,2.18,0.0,Dry,9.6
+88,Chan-Sathu Pradit Intersection Intersection,South / Rama III–Yan Nawa,13.70591,100.52866,2026-08-25 09:00:00,Tuesday,9,79.9,30.72,2.18,0.0,Dry,9.6
+123,Central barrier near the police box on Ratchadaphisek Road,North Corridor (Chatuchak–Lat Phrao),13.80536,100.575,2026-08-31 18:00:00,Monday,18,78.83,67.3,2.16,0.3,Light Rain,6.5
+414,Below/Under Phra Phuttha Yodfa Bridge (Memorial Bridge),Thonburi (West Bank),13.74018,100.49792,2026-08-26 11:00:00,Wednesday,11,76.1,30.23,2.15,0.1,Dry,4.7
+179,Footbridge in front of  PHYATHAI HOSPITAL 2 on Phahon Yothin Road,Old Town & Civic Center (Phra Nakhon–Dusit),13.76937,100.5407,2026-08-25 09:00:00,Tuesday,9,91.71,30.3,2.15,0.0,Dry,9.6
+599,Surasak Intersection,Inner CBD (Siam–Silom–Asok),13.72309,100.51926,2026-08-31 20:00:00,Monday,20,76.24,36.35,2.15,0.6,Light Rain,15.9
+913,TF-PP-01-แยกเอส-เอ-บี,Old Town & Civic Center (Phra Nakhon–Dusit),13.74563,100.50571,2026-08-31 20:00:00,Monday,20,86.98,30.63,2.14,0.6,Light Rain,15.9
+177,Footbridge in front of Chatuchak Park on Phahon Yothin Road,North Corridor (Chatuchak–Lat Phrao),13.80162,100.553,2026-08-25 09:00:00,Tuesday,9,81.92,31.28,2.12,0.0,Dry,9.6
+127,Near Soi Lat Phrao 30 on Lat Phrao Road,North Corridor (Chatuchak–Lat Phrao),13.81001,100.57511,2026-08-25 09:00:00,Tuesday,9,78.01,29.54,2.12,0.0,Dry,9.6
+178,Footbridge in front of  PHYATHAI HOSPITAL 2 on Phahon Yothin Road,Old Town & Civic Center (Phra Nakhon–Dusit),13.76938,100.54086,2026-08-25 09:00:00,Tuesday,9,80.71,26.1,2.11,0.0,Dry,9.6
+413,Tanao Road,Old Town & Civic Center (Phra Nakhon–Dusit),13.75318,100.49848,2026-08-25 09:00:00,Tuesday,9,90.57,31.6,2.1,0.0,Dry,9.6
+1361,In front of The Bank of Thailand: BOT on Sam Sen Road,Old Town & Civic Center (Phra Nakhon–Dusit),13.76854,100.50265,2026-08-25 09:00:00,Tuesday,9,93.79,37.03,2.1,0.0,Dry,9.6
+913,TF-PP-01-แยกเอส-เอ-บี,Old Town & Civic Center (Phra Nakhon–Dusit),13.74563,100.50571,2026-08-31 19:00:00,Monday,19,92.06,57.63,2.09,0.5,Light Rain,24.4
+1368,Lan Phra Rup Intersection,Old Town & Civic Center (Phra Nakhon–Dusit),13.76317,100.51347,2026-08-28 18:00:00,Friday,18,72.25,46.45,2.09,0.0,Dry,5.1
+219,Footbridge near Soi Ratchadaphisek 14 on Ratchadaphisek Road,East / Ratchada–Sukhumvit,13.78194,100.57389,2026-08-31 18:00:00,Monday,18,73.21,60.75,2.09,0.3,Light Rain,6.5
+1195,Near the police box on Mahai Sawan Road (Inbound),Thonburi (West Bank),13.70319,100.48865,2026-08-31 20:00:00,Monday,20,80.48,47.31,2.09,0.6,Light Rain,15.9
+1071,Central barrier near Soi Phahon Yothin 18  on Kamphaeng Phet Road,North Corridor (Chatuchak–Lat Phrao),13.79787,100.5512,2026-08-25 09:00:00,Tuesday,9,70.42,29.43,2.08,0.0,Dry,9.6
+542,Chit Lom Intersection,Inner CBD (Siam–Silom–Asok),13.73428,100.54219,2026-08-31 20:00:00,Monday,20,89.72,35.88,2.08,0.6,Light Rain,15.9
+432,Pathum Wan  Intersection,Inner CBD (Siam–Silom–Asok),13.73258,100.52896,2026-08-27 06:00:00,Thursday,6,75.0,31.05,2.08,0.1,Dry,1.8
+251,Footbridge near Dishongsaram Temple on Phetchaburi Road,Inner CBD (Siam–Silom–Asok),13.74985,100.55148,2026-08-31 20:00:00,Monday,20,71.03,44.56,2.08,0.6,Light Rain,15.9
+124,Central barrier near the police box on Ratchadaphisek Road,North Corridor (Chatuchak–Lat Phrao),13.80558,100.57475,2026-08-29 17:00:00,Saturday,17,87.78,65.79,2.07,0.7,Light Rain,5.7
+599,Surasak Intersection,Inner CBD (Siam–Silom–Asok),13.72309,100.51926,2026-08-31 19:00:00,Monday,19,98.35,79.6,2.07,0.5,Light Rain,24.4
+1361,In front of The Bank of Thailand: BOT on Sam Sen Road,Old Town & Civic Center (Phra Nakhon–Dusit),13.76854,100.50265,2026-08-31 20:00:00,Monday,20,78.5,32.33,2.06,0.6,Light Rain,15.9
+604,Silom-Naradhiwas Intersection,Inner CBD (Siam–Silom–Asok),13.72629,100.52776,2026-08-25 09:00:00,Tuesday,9,70.12,32.3,2.06,0.0,Dry,9.6
+913,TF-PP-01-แยกเอส-เอ-บี,Old Town & Civic Center (Phra Nakhon–Dusit),13.74563,100.50571,2026-08-29 13:00:00,Saturday,13,71.72,41.78,2.06,2.6,Moderate Rain,3.3
+412,Phra Athit Road,Thonburi (West Bank),13.76319,100.49491,2026-08-31 19:00:00,Monday,19,97.06,84.81,2.05,0.5,Light Rain,24.4
+413,Tanao Road,Old Town & Civic Center (Phra Nakhon–Dusit),13.75318,100.49848,2026-08-29 13:00:00,Saturday,13,73.52,31.23,2.05,2.6,Moderate Rain,3.3
+413,Tanao Road,Old Town & Civic Center (Phra Nakhon–Dusit),13.75318,100.49848,2026-08-31 19:00:00,Monday,19,87.59,66.46,2.05,0.5,Light Rain,24.4
+546,Panichayakarn junction,Old Town & Civic Center (Phra Nakhon–Dusit),13.76319,100.51342,2026-08-28 18:00:00,Friday,18,72.67,43.43,2.04,0.0,Dry,5.1
+68,In front of bangkokbank Worachak Branch on Worachak Road,Old Town & Civic Center (Phra Nakhon–Dusit),13.74928,100.50754,2026-08-31 20:00:00,Monday,20,75.6,39.29,2.03,0.6,Light Rain,15.9
+139,Footbridge in front of Horwang School on Phahon Yothin Road,North Corridor (Chatuchak–Lat Phrao),13.81817,100.56304,2026-08-25 09:00:00,Tuesday,9,71.68,27.82,2.03,0.0,Dry,9.6
+938,TF-KP-03-รามคำแหง-พระราม-9,East / Ratchada–Sukhumvit,13.74761,100.60591,2026-08-25 10:00:00,Tuesday,10,70.25,26.93,2.03,0.1,Dry,9.3
+36,Near the police box and BRT Ratchapruek Station on Ratchapruek Road,Thonburi (West Bank),13.71497,100.47785,2026-08-31 21:00:00,Monday,21,74.95,23.21,2.03,0.4,Light Rain,10.7
+1188,Ratchathewi Intersection,Thonburi (West Bank),13.78288,100.40926,2026-08-28 19:00:00,Friday,19,90.47,76.28,2.03,0.1,Dry,6.3
+112,near the police box on Thiam Ruam Mit Road,East / Ratchada–Sukhumvit,13.76947,100.5729,2026-08-25 09:00:00,Tuesday,9,74.28,48.66,2.03,0.0,Dry,9.6
+939,TF-KP-04-แยกมหาดไทย,East / Ratchada–Sukhumvit,13.76061,100.62467,2026-08-26 20:00:00,Wednesday,20,72.59,26.19,2.03,0.0,Dry,4.4
+569,Jor Por Ror  Intersection,Old Town & Civic Center (Phra Nakhon–Dusit),13.75996,100.50763,2026-08-31 19:00:00,Monday,19,93.02,75.37,2.02,0.5,Light Rain,24.4
+915,TF-KS-01-วงเวียนใหญ่,Thonburi (West Bank),13.72639,100.49213,2026-08-28 18:00:00,Friday,18,83.27,51.07,2.02,0.0,Dry,5.1
+188,Footbridge near Soi Rama 3 Soi68 on Rama 3 Road,South / Rama III–Yan Nawa,13.7031,100.54591,2026-08-31 19:00:00,Monday,19,96.84,79.99,2.01,0.5,Light Rain,24.4
+277,Footbridge near Soi Rang Nam on Phayathai Road,Old Town & Civic Center (Phra Nakhon–Dusit),13.76429,100.53867,2026-08-25 09:00:00,Tuesday,9,70.18,28.03,2.01,0.0,Dry,9.6
+371,Thewet Intersection,Old Town & Civic Center (Phra Nakhon–Dusit),13.76951,100.50385,2026-08-31 19:00:00,Monday,19,92.17,69.66,2.01,0.5,Light Rain,24.4
+414,Below/Under Phra Phuttha Yodfa Bridge (Memorial Bridge),Thonburi (West Bank),13.74018,100.49792,2026-08-31 19:00:00,Monday,19,78.31,66.43,2.01,0.5,Light Rain,24.4

@@ -1,0 +1,368 @@
+osm_id,poi_type,name,latitude,longitude
+Q1039683,transit_station,Sam Yan MRT Station,13.7323,100.529
+Q1036857,transit_station,Phra Ram 9 MRT Station,13.757222,100.565278
+Q4923841,transit_station,Sutthisan MRT Station,13.79,100.574
+Q4924317,transit_station,Ratchadaphisek MRT Station,13.7991,100.575
+Q6633637,transit_station,Thailand Cultural Centre MRT Station,13.7661,100.57
+Q13021853,transit_station,Huai Khwang MRT Station,13.7786,100.574
+Q873690,transit_station,Saphan Khwai BTS Station,13.7938,100.549731
+Q4384431,transit_station,Bang Sue MRT Station,13.8024,100.541
+Q13021632,transit_station,Bang Son MRT Station,13.820389,100.532444
+Q4923316,transit_station,Lumphini MRT Station,13.7256,100.546
+Q71099728,education,Banthongyord Badminton School,13.74107,100.364978
+Q61361211,hospital,Taksin Hospital,13.730689,100.508708
+Q132860626,education,Piboon Prachasan School,13.763015,100.551773
+Q114431291,shopping_mall,EMSPHERE,13.732354,100.56653
+Q30280370,hospital,Priest Hospital,13.762026,100.526369
+Q18205421,education,Bangkok Preparatory International School,13.71485,100.60144
+Q27963385,education,Chinorotwittayalai school,13.747622,100.479032
+Q7041733,education,Niva International School,13.803033,100.633307
+Q7129491,education,Pan-Asia International School,13.703268,100.686558
+Q7503681,education,Shrewsbury International School,13.710028,100.509222
+Q6673161,hospital,Ramathibodi Hospital,13.766667,100.526667
+Q6673164,hospital,Praram 9 Hospital,13.753039,100.570808
+Q7188400,hospital,Phyathai 1 Hospital,13.756944,100.536389
+Q7188401,hospital,Phyathai 3 Hospital,13.723264,100.463597
+Q7188402,hospital,Phyathai 2 Hospital,13.770278,100.540556
+Q476521,education,King Mongkut's University of Technology Thonburi,13.651361,100.493896
+Q626804,education,Mahidol University,13.793406,100.322514
+Q745391,education,Assumption University,13.612056,100.837694
+Q4921359,education,Protpittayapayat School,13.726523,100.784477
+Q5350286,education,Ekamai International School,13.731381,100.59234
+Q5436738,shopping_mall,Fashion Island,13.825803,100.679096
+Q20582973,hospital,Nopparat Rajathanee Hospital,13.816243,100.687438
+Q5428916,education,"Faculty of Arts, Chulalongkorn University",13.739325,100.533538
+Q5907044,education,Horwang School,13.818661,100.561018
+Q6049486,education,International Community School,13.667028,100.652083
+Q6331139,education,KIS International School,13.771944,100.589444
+Q6673301,education,Regent's International School Bangkok,13.770306,100.583694
+Q6673359,education,Sacred Heart Convent School,13.718134,100.557271
+Q6673465,education,Rittiyawannalai School,13.913108,100.625312
+Q6673503,education,Wat Putthabucha School,13.65098,100.475063
+Q6673562,education,"Patumwan Demonstration School, Srinakharinwirot University",13.740318,100.534984
+Q6673587,education,Sarawittaya School,13.851597,100.582738
+Q6673622,education,Saint Gabriel's College,13.775833,100.506389
+Q6673646,education,Triam Udom Suksa Pattanakarn School,13.7292,100.647
+Q6895741,transit_station,Sam Sen Railway Station,13.779444,100.529722
+Q13027039,education,โรงเรียนบาลีสาธิตศึกษา มหาวิทยาลัยมหาจุฬาลงกรณราชวิทยาลัย,13.745373,100.49327
+Q13027136,education,Matthayom Wat Benchamabophit School,13.765876,100.512521
+Q13027198,education,Wat Suthiwararam School,13.7124,100.512
+Q15262062,education,New International School of Thailand,13.747278,100.559172
+Q16304492,shopping_mall,The Old Siam Plaza,13.745535,100.500072
+Q13026863,hospital,Rajavithi Hospital,13.765302,100.536397
+Q13026869,hospital,Hua Chiew Hospital,13.7499,100.5153
+Q13026878,hospital,Siriraj Piyamaharajkarun Hospital,13.76025,100.485806
+Q13026886,hospital,Hospital for Tropical Diseases (Thailand),13.766444,100.533699
+Q6633183,transit_station,Bang Chak BTS Station,13.696014,100.6057
+Q6633186,transit_station,Punnawithi BTS Station,13.688919,100.609211
+Q4855194,education,Bangkok Christian College,13.720589,100.523095
+Q4973767,education,Bromsgrove International School Thailand,13.8195,100.797
+Q13027235,education,Satri Si Suriyothai School,13.714968,100.515989
+Q3808815,education,Navamindradhiraj University,13.781,100.5051
+Q4924325,education,Krirk University,13.8734,100.6
+Q3104836,shopping_mall,Jewelry Trade Center,13.722778,100.52
+Q3145248,hospital,Bangkok Adventist Hospital,13.757778,100.519167
+Q4836124,hospital,BNH Hospital,13.724722,100.534167
+Q4855197,hospital,Bangkok Christian Hospital,13.728333,100.531111
+Q13021685,transit_station,Bang Sue Junction Railway Station,13.802778,100.539444
+Q4936621,education,Bodindecha (Sing Singhaseni) School,13.768131,100.614889
+Q6633173,transit_station,Bang Na BTS Station,13.668075,100.604658
+Q6633805,transit_station,Bearing BTS Station,13.659336,100.60105
+Q13021857,transit_station,Udom Suk BTS Station,13.6803,100.61
+Q20947630,education,Korean International School of Bangkok,13.862308,100.800193
+Q25112703,hospital,Somdet Chaopraya Institute of Psychiatry,13.730455,100.504401
+Q1702536,education,Joint Graduate School of Energy and Environment,13.639117,100.47532
+Q16307356,education,"Prasarnmit Demonstration School, Srinakharinwirot University",13.742906,100.565556
+Q16306839,education,Phra Tumnuk Suankularb School,13.747493,100.492061
+Q6149301,transit_station,Ari BTS Station,13.779703,100.544642
+Q13027236,education,Satriwitthaya 2 School,13.830985,100.615814
+Q13027363,education,Amnuay Silpa School,13.760207,100.527787
+Q1132082,education,Dhurakij Pundit University,13.8711,100.55
+Q5026694,hospital,Camillian Hospital,13.739338,100.583755
+Q13018770,education,Phranakhon Rajabhat University,13.876736,100.589978
+Q13013458,education,Chulalongkorn Business School,13.734143,100.530036
+Q1300503,education,RIS Swiss Section-Deutschsprachige Schule Bangkok,13.782965,100.728214
+Q1734895,education,Kasem Bundit University,13.738056,100.626972
+Q1742058,education,King Mongkut's University of Technology North Bangkok,13.8204,100.5152
+Q1799929,education,University of the Thai Chamber of Commerce,13.779839,100.560361
+Q25104550,transit_station,Pradiphat Station,13.792861,100.535389
+Q4855220,education,Bangkok Patana School,13.663056,100.621944
+Q4855600,education,Bangpakok Wittayakom School,13.683308,100.495084
+Q23308257,transit_station,Ratchawithi Station,13.770232,100.526336
+Q25104548,transit_station,Sam Sen Station,13.7796,100.53
+Q7832828,education,Traill International School,13.7515,100.615
+Q7981679,education,Wells International School,13.702012,100.603336
+Q7918740,hospital,Vejthani International Hospital,13.771923,100.636152
+Q8048681,hospital,Yanhee Hospital,13.799616,100.511254
+Q1528410,education,National Institute of Development Administration,13.769621,100.652622
+Q1627659,education,Sripatum University,13.855268,100.585322
+Q1036841,transit_station,Sukhumvit MRT Station,13.7376,100.561
+Q4924120,transit_station,Asok BTS Station,13.737033,100.560419
+Q6633167,transit_station,Nana BTS Station,13.740603,100.555397
+Q100635380,transit_station,Thung Song Hong Station,13.859954,100.567454
+Q4921013,transit_station,Phetchaburi MRT Station,13.7491,100.563
+Q6633184,transit_station,Ratchathewi BTS Station,13.751875,100.531575
+Q15139351,transit_station,Phaya Thai BTS Station,13.756942,100.533844
+Q6633462,transit_station,Ratchaprarop Station,13.7548,100.543
+Q11340409,transit_station,Makkasan station,13.751,100.5613
+Q16825140,education,Anglo Singapore International School,13.6882,100.609
+Q16433690,education,Civil Aviation Training Center,13.799886,100.55401
+Q16956253,education,New Sathorn International School,13.701235,100.536285
+Q13018784,education,Suan Dusit University,13.77589,100.5103
+Q13018812,education,Rajamangala University of Technology Phra Nakhon,13.761843,100.513487
+Q13018814,education,Rajamangala University of Technology Tawan-ok Chakrabongse Bhuwanat,13.7782,100.557131
+Q6374139,education,Kasetsart University Laboratory School,13.85136,100.56699
+Q873641,transit_station,Mo Chit BTS Station,13.802583,100.553833
+Q4919752,transit_station,Phahon Yothin MRT Station,13.8129,100.562
+Q4923372,transit_station,Lat Phrao MRT Station,13.8064,100.573
+Q6633329,transit_station,Bang Khen Station,13.849366,100.561672
+Q6633742,transit_station,Chatuchak Park MRT Station,13.8027,100.554
+Q1016037,transit_station,Siam BTS Station,13.745619,100.534228
+Q1030185,transit_station,Ratchadamri BTS Station,13.739192,100.539408
+Q23925684,transit_station,Krung Thep Aphiwat Central Terminal,13.805,100.541667
+Q2056855,education,Pathumwan Institute of Technology,13.74718,100.525384
+Q4921113,transit_station,Phloen Chit BTS Station,13.743081,100.549019
+Q6633149,transit_station,Chit Lom BTS Station,13.744108,100.543097
+Q13021858,transit_station,Hua Lamphong MRT Station,13.7373,100.518
+Q1132062,education,Sasin Graduate Institute of Business Administration of Chulalongkorn University,13.742583,100.527222
+Q1047745,education,Srinakharinwirot University,13.745,100.565
+Q1209824,education,Silpakorn University,13.7531,100.490203
+Q5666554,education,"Harrow International School, Bangkok",13.9062,100.586
+Q16434427,education,"Faculty of Economics, Chulalongkorn University",13.73433,100.531603
+Q6585967,transit_station,Don Muang Station (former),13.919722,100.600833
+Q6633628,transit_station,Ramkhamhaeng Station,13.7429,100.6
+Q5522261,education,Garden International School Bangkok,13.714569,100.54624
+Q18394263,education,Thonburi University,13.716313,100.347485
+Q6895740,transit_station,Wat Sing Station,13.6832,100.448
+Q13590884,transit_station,Kamphaeng Phet MRT station,13.7977,100.548
+Q18162596,transit_station,Bang Wa BTS Station,13.7206,100.458
+Q13021824,transit_station,Wongwian Yai Station,13.7211,100.495
+Q4381437,education,Siam University,13.721667,100.453194
+Q13025582,education,Debsirin school,13.747,100.515889
+Q13026843,hospital,Bangkok Metropolitan Administration General Hospital,13.7464,100.5095
+Q806480,education,Bangkok University,14.039511,100.615364
+Q849209,education,King Mongkut's Institute of Technology Ladkrabang,13.726725,100.780125
+Q6673427,education,Rajavinit Mathayom School,13.75976,100.51777
+Q13018783,education,Suan Sunandha Rajabhat University,13.775405,100.508112
+Q13021854,transit_station,Lak Si station,13.886334,100.581915
+Q100633037,transit_station,Talat Mai Don Mueang railway station,13.914284,100.597937
+Q13021838,transit_station,Wutthakat BTS Station,13.7123,100.471
+Q18388309,transit_station,Pho Nimit BTS Station,13.719167,100.485917
+Q1021951,shopping_mall,Gaysorn,13.745143,100.540763
+Q4921067,transit_station,Queen Sirikit National Convention Center MRT Station,13.7231,100.56
+Q4924220,transit_station,Thong Lo BTS Station,13.7242,100.579
+Q4924738,transit_station,Phra Khanong BTS Station,13.715194,100.591283
+Q108230538,hospital,MedPark Hospital,13.721996,100.556262
+Q118307585,hospital,ViMUT-Theptarin Hospital,13.714849,100.576784
+Q18393239,transit_station,Talat Phlu BTS Station,13.7142,100.477
+Q13027147,education,Mater Dei School,13.743217,100.543108
+Q452406,education,Kasetsart University,13.848597,100.56805
+Q4740292,shopping_mall,Gaysorn Amarin,13.743611,100.541389
+Q5060540,shopping_mall,Central Chidlom,13.744444,100.544444
+Q13024979,shopping_mall,Central Embassy,13.743822,100.546414
+Q141911285,hospital,Ramkhamhaeng 2 Hospital,13.792417,100.704611
+Q13027230,education,Satri Wat Rakhang School,13.75227,100.486152
+Q4385323,hospital,Siriraj Hospital,13.757925,100.485849
+Q6895717,transit_station,Thonburi railway station,13.760611,100.478932
+Q130198,transit_station,Thonburi Railway Station,13.759722,100.486944
+Q1028691,transit_station,Phrom Phong BTS Station,13.730439,100.569731
+Q1028755,transit_station,On Nut BTS Station,13.705611,100.601083
+Q4919536,transit_station,Ekkamai BTS Station,13.719558,100.585175
+Q4920172,transit_station,Khlong Toei MRT Station,13.7224,100.554
+Q15283201,transit_station,Lat Krabang Station (Airport Rail Link),13.727778,100.748417
+Q7375693,education,Ruamrudee International School,13.782846,100.728139
+Q16307650,transit_station,Siriraj,13.760694,100.485056
+Q66546549,education,Suwannaram Wittayakom School,13.763056,100.476111
+Q13021717,transit_station,Bang Bamru Railway Station,13.7918,100.4776
+Q76972519,transit_station,Ratchayothin BTS station,13.829921,100.569767
+Q76973081,transit_station,Kasetsart University BTS station,13.842068,100.576858
+Q76973119,transit_station,Sena Nikhom BTS station,13.836557,100.573629
+Q96075530,transit_station,Bang Bua BTS station,13.856152,100.58513
+Q96096835,transit_station,Royal Forest Department BTS station,13.850475,100.581793
+Q7924610,hospital,Vibhavadi Hospital,13.846111,100.562222
+Q95770065,transit_station,Bang O MRT Station,13.799224,100.510007
+Q95770449,transit_station,Bang Phlat MRT Station,13.792477,100.504943
+Q16139354,education,Wat Raja o ros school,13.703056,100.4625
+Q16306299,transit_station,Bang Bon railway halt,13.666389,100.428694
+Q203701,education,Suankularb Wittayalai School,13.742814,100.498729
+Q83555413,transit_station,Sirindhorn MRT station,13.784143,100.493746
+Q13027229,education,Satriwithaya School,13.757314,100.502004
+Q25111670,education,Benjamarachalai School,13.750961,100.49973
+Q13026964,education,Talaphat Suksa School,13.752579,100.497337
+Q141261836,education,Nilprapunt School,13.780182,100.459788
+Q61359058,transit_station,Sam Yot MRT station,13.74725,100.501333
+Q19794088,transit_station,Sanam Chai Station,13.743864,100.494675
+Q16307060,education,Rajini School,13.742538,100.494003
+Q108596711,transit_station,Wat Samian Nari station,13.84159,100.55749
+Q13026967,education,Taweethapisek Bangkhunthain School,13.582844,100.420552
+Q25111183,education,Darunsikkhalai School for Innovative Learning,13.650149,100.495017
+Q5060219,shopping_mall,Central Rama 2,13.663395,100.438031
+Q6960693,hospital,Nakornthon Hospital,13.660311,100.433339
+Q109777066,hospital,Bang Khun Thian Geriatric Hospital,13.5728,100.422887
+Q142124844,education,Bharat Vidyalaya School,13.750605,100.502136
+Q5060220,shopping_mall,Central Rama 3,13.6976,100.5378
+Q13021806,transit_station,Mae Nam railway station,13.713958,100.55361
+Q66087746,transit_station,Fai Chai MRT station,13.755556,100.469167
+Q66372327,transit_station,Bang Khun Non MRT station,13.763731,100.473668
+Q66554578,education,Wat Chao Am school,13.774722,100.465
+Q59206965,hospital,Thonburi Hospital,13.752611,100.479639
+Q13027040,education,Pali Triam Udom Suksa School,13.7543,100.491749
+Q13027188,education,Wat Rajabopit School,13.743939,100.495216
+Q66605765,education,Wat Bang Sao Thong school,13.743333,100.4675
+Q4855238,education,Bangkokthonburi University,13.766522,100.346503
+Q5060217,shopping_mall,Central Pinklao,13.7785,100.4766
+Q59206862,hospital,Chaophya Hospital,13.78,100.470278
+Q13027026,education,Bangmod Wittaya School,13.681245,100.465266
+Q121878235,hospital,Bangmod Hospital,13.67199,100.456469
+Q4922512,transit_station,Sanam Pao BTS Station,13.772622,100.542092
+Q66088546,transit_station,Charan 13 MRT station,13.740096,100.470729
+Q874477,education,Triam Udom Suksa School,13.7408,100.533
+Q25451302,education,Ritthinarongron School,13.730415,100.485213
+Q6797522,hospital,Paolo Kaset Hospital,13.83557,100.574191
+Q16324536,hospital,Vichaiyut Hospital,13.779936,100.532107
+Q13021839,transit_station,Saint Louis BTS station,13.721063,100.527117
+Q13027391,education,Saint Joseph Convent School,13.726212,100.534494
+Q13021620,transit_station,Tha Phra MRT Station,13.729381,100.474211
+Q25537502,transit_station,Itsaraphap,13.738333,100.485833
+Q108004772,transit_station,Chok Chai 4,13.79452,100.594367
+Q128783175,hospital,Rattanapracharak Hospital,13.910488,100.753667
+Q6633446,transit_station,Lak Si Station,13.884053,100.582656
+Q6633722,transit_station,Hua Mak Station,13.73806,100.645501
+Q13026975,education,โรงเรียนทีปังกรวิทยาพัฒน์ (ทวีวัฒนา) ในพระราชูปถัมภ์ฯ,13.750889,100.348611
+Q66625149,education,Wat Nai Rong school,13.775611,100.472333
+Q2521716,shopping_mall,Emporium,13.7307,100.5689
+Q5060205,shopping_mall,CentralPlaza Bangna,13.6684,100.6344
+Q13015636,transit_station,Phutthamonthon Sai 2 railway stop,13.799972,100.395056
+Q16271193,transit_station,Sala Thammasop Railway Station,13.801,100.371
+Q66554783,education,Wat Bang Khun Non school,13.766944,100.468889
+Q2097170,shopping_mall,J.J Mall,13.8023,100.5486
+Q5060214,shopping_mall,Central Ladprao,13.816944,100.56
+Q13026076,shopping_mall,Asiatique The Riverfront Destination,13.706021,100.50466
+Q30279763,hospital,Charoenkrung Pracharak Hospital,13.69425,100.494256
+Q110952147,hospital,Vimut Hospital,13.788882,100.548143
+Q13021860,transit_station,Lak Song MRT Station,13.710844,100.40949
+Q1030167,transit_station,National Stadium BTS Station,13.746514,100.529108
+Q18711817,education,Prayaprasertsuntrasai School,13.767487,100.611094
+Q913929,shopping_mall,Siam Center,13.746389,100.5325
+Q972334,shopping_mall,Siam Paragon,13.746389,100.535
+Q1833446,shopping_mall,Siam Discovery Center,13.746791,100.531394
+Q1856401,shopping_mall,Siam Square,13.744417,100.533139
+Q3270302,shopping_mall,CentralWorld,13.746944,100.539722
+Q13026856,hospital,Bhumibol Adulyadej Hospital,13.909018,100.618248
+Q6673162,hospital,Police General Hospital,13.7425,100.538611
+Q125929,transit_station,Hua Lamphong railway station,13.7389,100.5167
+Q1021955,shopping_mall,The Esplanade,13.7667,100.57
+Q13024360,shopping_mall,Gateway Ekamai,13.718512,100.585763
+Q13027855,shopping_mall,IT Square,13.885764,100.581169
+Q16434515,shopping_mall,Fortune Town,13.758152,100.565034
+Q30286983,hospital,Chulabhorn Hospital,13.880985,100.575932
+Q16307590,transit_station,Hua Mak Railway Station,13.738384,100.639712
+Q1185548,education,Ramkhamhaeng University,13.756224,100.617425
+Q1926372,shopping_mall,MBK Center,13.745556,100.53
+Q13026866,hospital,Ramkhamhaeng Hospital,13.75877,100.63655
+Q13021643,transit_station,Phahon Yothin 24 BTS Station,13.822972,100.565722
+Q13021812,transit_station,Wong Sawang MRT station,13.829972,100.526444
+Q13021868,transit_station,Tao Pun MRT station,13.80615,100.530824
+Q16307668,transit_station,Ha Yaek Lat Phrao BTS station,13.816556,100.562
+Q6903247,education,Yothinburana School,13.813719,100.519977
+Q7885824,shopping_mall,Union Mall,13.813587,100.561841
+Q13015639,transit_station,SRT telegraph post at km.10.375,13.821056,100.542417
+Q104211764,transit_station,Bhumibol Adulyadej Hospital BTS station,13.910671,100.617439
+Q104211805,transit_station,Yaek Kor Por Aor BTS station,13.924903,100.625887
+Q19794085,transit_station,Bang Khae MRT Station,13.711944,100.422222
+Q19591350,education,Rittiyawannalai 2 School,13.928215,100.661494
+Q3278033,shopping_mall,Terminal 21,13.7375,100.560556
+Q6045691,shopping_mall,Interchange21,13.73662,100.561785
+Q3246596,hospital,Bumrungrad Hospital,13.746325,100.552635
+Q745379,education,Assumption College,13.723085,100.515907
+Q1021944,transit_station,Saphan Taksin BTS Station,13.718775,100.514106
+Q95769171,transit_station,Bang Pho MRT Station,13.806327,100.521041
+Q16307626,education,Tep Samrit Wittaya School,13.80573,100.52579
+Q18337808,education,Wat Wetawan school,13.816572,100.529842
+Q97225772,shopping_mall,Gateway At Bangsue,13.805865,100.524001
+Q7401669,hospital,Saint Louis Hospital,13.7195,100.525111
+Q23869363,transit_station,Bang Son Station,13.8221,100.5342
+Q1030152,transit_station,Surasak BTS Station,13.7192,100.521
+Q1030199,transit_station,Chong Nonsi BTS Station,13.723786,100.529444
+Q1036816,transit_station,Si Lom MRT Station,13.728828,100.537798
+Q16140680,education,Assumption Convent,13.72285,100.51435
+Q7749766,shopping_mall,The Mall Bangkapi,13.7522,100.61
+Q13021833,transit_station,Sala Daeng BTS Station,13.728508,100.534133
+Q6673464,education,Wattana Wittaya Academy,13.744288,100.560534
+Q66372347,transit_station,Bang Yi Khan MRT station,13.777464,100.485335
+Q12269729,education,Taweethapisek School,13.7453,100.483
+Q16306963,education,Wat Nongkhaem School,13.675974,100.339185
+Q16307528,education,St Peter's School,13.73577,100.430609
+Q686825,shopping_mall,Platinum Fashion Mall,13.75,100.539444
+Q2800701,shopping_mall,Pantip Plaza,13.75,100.5375
+Q70850370,hospital,Mae Fah Luang University Hospital Bangkok,13.741658,100.562196
+Q112944727,hospital,Sukhumvit hospital,13.719066,100.587439
+Q13021653,transit_station,Phasi Charoen MRT Station,13.712778,100.434306
+Q16307680,transit_station,Phet Kasem 48 MRT station,13.715417,100.445417
+Q25338468,education,Wat Rang Bua School,13.710833,100.439528
+Q16304075,shopping_mall,Seacon Bangkae,13.712681,100.435193
+Q6633378,transit_station,Lat Krabang Station,13.7275,100.748611
+Q119887710,hospital,Navavej International Hospital,13.817673,100.643451
+Q97230564,shopping_mall,Pata,13.771225,100.483711
+Q30280688,hospital,Lerdsin Hospital,13.72301,100.517225
+Q13018823,education,Rajamangala University of Technology Krungthep,13.713626,100.537353
+Q16738798,hospital,Phyathai Nawamin Hospital,13.825144,100.657128
+Q110859252,hospital,Bangpo General Hospital,13.806997,100.523189
+Q13027355,education,Assumption College Primary Section,13.716465,100.526953
+Q13021625,transit_station,Ladkrabang Inland Container Depot,13.7374,100.765
+Q4919845,transit_station,Victory Monument BTS Station,13.762744,100.537086
+Q13027090,education,Phyathai School,13.759813,100.528799
+Q7127714,shopping_mall,Palladium Square,13.750187,100.542241
+Q16138459,hospital,Phramongkutklao Hospital,13.76716,100.534205
+Q16434104,transit_station,Makkasan Railway Station,13.7537,100.5474
+Q6633300,transit_station,Taling Chan Junction,13.7888,100.441
+Q13015630,transit_station,Ban Chimphli railway station,13.799167,100.420833
+Q66091132,transit_station,Bang Wa MRT station,13.720139,100.457028
+Q16307599,transit_station,Rajabhat Phranakhon MRT station,13.879389,100.590194
+Q61357968,transit_station,Wat Phra Si Mahathat station,13.875917,100.59625
+Q96096780,transit_station,11th Infantry Regiment BTS station,13.867521,100.591982
+Q104211602,transit_station,Phahon Yothin 59 BTS station,13.882515,100.600885
+Q5060222,shopping_mall,Central Ramindra,13.872283,100.602004
+Q16307526,transit_station,Phawana,13.800187,100.584159
+Q5060212,shopping_mall,Central Rama 9,13.758357,100.566093
+Q4855213,hospital,Bangkok Hospital,13.745,100.585
+Q11299922,transit_station,Khlong Tan,13.744278,100.58975
+Q13021691,transit_station,Talat Phlu Station,13.7208,100.478
+Q11299499,transit_station,Krung Thon Buri BTS Station,13.720928,100.502694
+Q104212231,transit_station,Charoen Nakhon BTS station,13.72638,100.50904
+Q59765881,shopping_mall,Lhong 1919,13.734289,100.507631
+Q13021737,transit_station,Pak Khlong San,13.7291,100.511
+Q35596136,transit_station,Don Mueang station,13.914688,100.597869
+Q104211647,transit_station,Sai Yud BTS station,13.888368,100.604276
+Q104211663,transit_station,Saphan Mai BTS station,13.89669,100.609197
+Q66091152,transit_station,Bang Phai MRT station,13.724528,100.465056
+Q30280554,hospital,Queen Sirikit National Institute of Child Health,13.766022,100.535116
+Q6633388,transit_station,Rang Pho Station,13.639167,100.398056
+Q13021736,transit_station,Pradiphat,13.792861,100.535389
+Q16307079,education,La Salle School Bangkok,13.657864,100.63182
+Q6746965,hospital,Manarom Hospital,13.664569,100.601812
+Q6895675,transit_station,Ban Thap Chang Station,13.732849,100.69071
+Q6577701,shopping_mall,Seacon Square,13.694167,100.648056
+Q7134332,shopping_mall,Paradise Park,13.6877,100.6472
+Q16307066,education,Rajinibon School,13.789444,100.513333
+Q2506557,education,Mahanakorn University of Technology,13.844128,100.85633
+Q128786062,hospital,Wetchakarunrasm Hospital,13.856894,100.859047
+Q13018775,education,Dhonburi Rajabhat University,13.734007,100.491656
+Q5979361,transit_station,Wongwian Yai Railway Station,13.7243,100.491
+Q6633293,transit_station,Chit Lada Station,13.7665,100.525
+Q104212244,transit_station,Khlong San BTS station,13.730367,100.507734
+Q104211775,transit_station,Royal Thai Air Force Museum BTS station,13.917886,100.621726
+Q107751653,transit_station,Kan Kheha Station,13.898525,100.588904
+Q108838022,education,Wat Noi Nopphakhun school,13.784444,100.520278
+Q120175075,hospital,Ruamjairak hospital,13.693797,100.601733
+Q113695619,hospital,Ladprao General Hospital,13.778712,100.623817
+Q108253765,hospital,Somdech Phra Pinklao Hospital,13.710431,100.486091
+Q109127834,transit_station,Phaya Thai railway halt,13.756717,100.534835
+Q16307033,education,Bansomdejchaopraya Rajabhat University,13.732199,100.488178
+Q16434075,shopping_mall,River City Shopping Complex,13.7304,100.5133
+Q2507561,education,Vajiravudh College,13.775556,100.518889
+Q6629973,hospital,Vajira Hospital,13.780556,100.509167
+Q2652946,hospital,Thian Fah Foundation Hospital,13.7382,100.5123
+Q13021830,transit_station,Wat Mangkon MRT station,13.742,100.510028
+Q50365568,education,Wat Pathum Khongkha school,13.736944,100.510833
+Q13021666,transit_station,Khlong Luang Phaeng railway station,13.72025,100.863139

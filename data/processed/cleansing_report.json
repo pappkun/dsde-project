@@ -1,0 +1,18 @@
+{
+  "raw_images_total": 61319,
+  "corrupted_removed": 504,
+  "blackout_removed": 6,
+  "frozen_removed": 585,
+  "duplicates_removed": 0,
+  "valid_images_retained": 60224,
+  "retention_rate_pct": 98.21,
+  "hourly_panel_rows": 10579,
+  "cameras_count": 100,
+  "date_range": [
+    "2026-08-25 06:00:00",
+    "2026-08-31 21:00:00"
+  ],
+  "rainy_hours_count": 63,
+  "total_osm_pois": 367,
+  "bangkok_districts_scraped": 50
+}

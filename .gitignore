@@ -1,0 +1,13 @@
+# Large raw dataset & intermediate cache (excluded from Git)
+cctv_images/
+data/interim/
+*.pdf
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

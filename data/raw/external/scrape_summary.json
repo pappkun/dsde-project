@@ -1,0 +1,16 @@
+{
+  "weather_rows": 168,
+  "air_quality_rows": 168,
+  "osm_pois_rows": 367,
+  "osm_poi_types": {
+    "transit_station": 143,
+    "education": 125,
+    "hospital": 57,
+    "shopping_mall": 42
+  },
+  "bangkok_districts_rows": 50,
+  "date_range": [
+    "2026-08-25",
+    "2026-08-31"
+  ]
+}
