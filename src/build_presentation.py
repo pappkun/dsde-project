@@ -181,8 +181,8 @@ def build_html() -> str:
     ]
     svg_fi = svg_hbar_chart(fi_items, max_val=max(0.95, float(top_fi["importance_mean"].max()) * 1.08), width=500, height=185, fmt="{:.3f}")
 
-    # Pick a high-contrast visual proof camera (e.g., Camera 123 or first available with all 3 images)
-    vis_cam_id = 123
+    # Pick a high-contrast dry daytime visual proof camera (Camera 112: Thiam Ruam Mit Rd)
+    vis_cam_id = 112
     vis_sub = samples[samples["camera_id"] == vis_cam_id]
     if len(vis_sub) < 3:
         vis_cam_id = int(samples["camera_id"].iloc[0])
