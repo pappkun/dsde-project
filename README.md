@@ -57,7 +57,6 @@ flowchart LR
 ├── run_pipeline.py                  # One-command end-to-end orchestrator
 ├── app.py                           # Interactive 5-tab Streamlit + Plotly BI Dashboard
 ├── requirements.txt                 # Python dependencies
-├── PRESENTATION_GUIDE.md            # 15-min YouTube video script, slide outline & Discord template
 ├── cctv_info.csv                    # Provided 100-camera metadata
 ├── cctv_images/                     # Provided 61,319 raw CCTV images (100 camera folders)
 ├── src/

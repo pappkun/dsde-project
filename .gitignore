@@ -1,7 +1,16 @@
 # Large raw dataset & intermediate cache (excluded from Git)
 cctv_images/
 data/interim/
-2110403_2026s1_Project_CEDT.pdf
+*.pdf
+*.mp4
+
+# Local helper notes & draft slides
+PRESENTATION_GUIDE.md
+REPORT.md
+SPEAKING_SCRIPT.md
+VOICEOVER_SCRIPT.md
+slides/
+src/build_presentation.py
 
 # Python caches & virtual environments
 __pycache__/
