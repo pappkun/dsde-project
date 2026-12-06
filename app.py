@@ -154,7 +154,14 @@ def main() -> None:
         with c_left:
             st.subheader("Interactive Bangkok Traffic Map")
             ctrl1, ctrl2 = st.columns([2, 1])
-            sel_hour = ctrl1.slider("Select Hour of Day (00:00 – 23:00)", 0, 23, 17, format="%02d:00")
+            min_hr, max_hr = int(hourly["hour"].min()), int(hourly["hour"].max())
+            sel_hour = ctrl1.slider(
+                f"Select Hour of Day ({min_hr:02d}:00 – {max_hr:02d}:00)",
+                min_hr,
+                max_hr,
+                19,
+                format="%02d:00",
+            )
             color_mode = ctrl2.selectbox("Color Markers By", ["Traffic Index", "Cluster Archetype", "Urban Zone"])
 
             map_df = (
