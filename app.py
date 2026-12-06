@@ -166,7 +166,7 @@ def main() -> None:
             )
 
             if color_mode == "Traffic Index":
-                fig_map = px.scatter_mapbox(
+                fig_map = px.scatter_map(
                     map_df,
                     lat="latitude",
                     lon="longitude",
@@ -192,7 +192,7 @@ def main() -> None:
                 )
             else:
                 col_key = "cluster_name" if color_mode == "Cluster Archetype" else "urban_zone"
-                fig_map = px.scatter_mapbox(
+                fig_map = px.scatter_map(
                     map_df,
                     lat="latitude",
                     lon="longitude",
@@ -211,7 +211,7 @@ def main() -> None:
                     center={"lat": 13.7563, "lon": 100.5300},
                     height=520,
                 )
-            fig_map.update_layout(mapbox_style="open-street-map", margin=dict(l=0, r=0, t=10, b=0))
+            fig_map.update_layout(map_style="open-street-map", margin=dict(l=0, r=0, t=10, b=0))
             st.plotly_chart(fig_map, use_container_width=True)
 
         with c_right:
