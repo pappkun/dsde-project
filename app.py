@@ -21,7 +21,6 @@ RAW_EXT_DIR = ROOT_DIR / "data" / "raw" / "external"
 
 st.set_page_config(
     page_title="Bangkok CCTV Traffic & Mobility Pulse",
-    page_icon="🚦",
     layout="wide",
     initial_sidebar_state="expanded",
 )
@@ -90,7 +89,7 @@ def main() -> None:
     model_metrics: dict = data["model_metrics"]
 
     # Sidebar Filters
-    st.sidebar.title("🚦 Bangkok CCTV Analytics")
+    st.sidebar.title("Bangkok CCTV Analytics")
     st.sidebar.caption("2110403 DSDE-CEDT Project (2026/1)")
     st.sidebar.markdown("---")
 
@@ -142,11 +141,11 @@ def main() -> None:
     k5.metric("Anomalies Flagged", f"{len(anomalies)}", "Z-score >= 2.0")
 
     tabs = st.tabs([
-        "🗺️ Spatial Map & Overview",
-        "⏱️ Temporal, Weather & Air Quality",
-        "🧩 Camera Archetypes & POIs",
-        "🤖 Predictive Model & Anomalies",
-        "📷 CCTV Visual Proof",
+        "Spatial Map & Overview",
+        "Temporal, Weather & Air Quality",
+        "Camera Archetypes & POIs",
+        "Predictive Model & Anomalies",
+        "CCTV Visual Proof",
     ])
 
     # ==================== TAB 1: SPATIAL MAP & OVERVIEW ====================
